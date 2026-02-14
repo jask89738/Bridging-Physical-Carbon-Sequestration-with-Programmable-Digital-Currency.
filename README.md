@@ -83,13 +83,13 @@ Planned audits by leading firms (e.g., Trail of Bits, CertiK) prior to mainnet l
 7. Roadmap & Future Vision
 Phase 1: Foundation (Current - MVP)
 
-✅ Live interactive prototype on Lovable.
+ Live interactive prototype on Lovable.
 
-✅ ERC-1155 smart contract architecture designed.
+ ERC-1155 smart contract architecture designed.
 
-⬜ Deploy on Hedera/Polygon testnet.
+ Deploy on Hedera/Polygon testnet.
 
-⬜ Integrate first IoT sensor simulator.
+ Integrate first IoT sensor simulator.
 
 Phase 2: Pilot Program (Q3 2024)
 
