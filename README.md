@@ -1,0 +1,2 @@
+# Bridging-Physical-Carbon-Sequestration-with-Programmable-Digital-Currency.
+Carbon Lock Chain is a Regenerative Finance (ReFi) infrastructure protocol that transforms opaque carbon credits into liquid, transparent, and verifiable digital assets. By integrating real-time IoT sensor data, AI-powered verification, and blockchain-based settlement, we enable the issuance of 1:1 carbon-backed stablecoins. 
